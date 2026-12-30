@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Welcome to the Attention, Language, and Learning (ALL) lab website! We conduct research in cognitive psychology, with a focus on attention (and related concepts such as cognitive control, executive functioning, etc.), language use in both monolingual and multilingual contexts, explicit and implicit learning, and the interactions among these processes. The ALL lab started its activities in the Fall of 2026.
+Welcome to the **Attention, Language, and Learning (ALL) lab** website! We conduct research in cognitive psychology, with a focus on attention (and related concepts such as cognitive control, executive functioning, etc.), language use in both monolingual and multilingual contexts, explicit and implicit learning, and the interactions among these processes. The ALL lab started its activities in the Fall of 2026.
 
 Here, you can find information about the lab members, research projects, publications, and other research outputs. Follow our blog to stay up to date with our activities!
 
