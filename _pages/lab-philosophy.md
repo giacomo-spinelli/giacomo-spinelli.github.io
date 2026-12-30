@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Lab philosophy
+title: lab philosophy
 permalink: /lab-philosophy/
 nav: true
 nav_order: 9
