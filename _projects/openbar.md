@@ -11,6 +11,9 @@ Can findings of more efficient attentional control in bilinguals be replicated, 
 
 OPEN BAR is funded by a Fondo Italiano per la Scienza (FIS) 3 Starting Grant to Giacomo Spinelli. Originally proposed with Sapienza University of Rome as a Host Institution, it has later been hosted by the University of Rome Tor Vergata. The abstract of the original proposal can be found below. A copy of the complete proposal (excluding the more technical parts) can be found <a href="{{ '/assets/pdf/openbar-proposal.pdf' | relative_url }}" target="_blank" rel="noopener">here</a>.
 
+Scientific questions about the project should be addressed to {% al_email_protect_link site.data.socials.email %}. 
+Administrative questions should be addressed to {% al_email_protect_link site.data.socials.openbar_admin_email %}.
+
 ## Abstract
 
 There is undeniable appeal in the notion that speaking a second language would not only confer social, cultural, and economic advantages, but also benefit the performance of such cognitive functions as attentional control. However, following initial enthusiasm with this **bilingual advantage (BA) hypothesis**, evidence for such an advantage has been **hard to replicate consistently**. These difficulties, however, have never been fatal for the hypothesis, because they either came from replications that are not of the direct type (i.e., faithful reproductions of the original study to the extent possible) and/or they involved measures affected by several problems (e.g., poor psychometric properties) that could explain why null results may arise. The result is a stalemate where little progress is made despite the **many resources** researchers and funders continue to invest in the topic. By directly addressing the replicability of BA studies in an innovative combination of open, meta-, and cognitive science, **OPEN BAR promises to break this stalemate**. 
