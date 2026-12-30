@@ -2,7 +2,7 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Attention, Language, and Learning (ALL) lab # the website title (if blank, full name will be used instead)
+title: ALL lab # the website title (if blank, full name will be used instead)
 first_name: Giacomo
 last_name: Spinelli
 contact_note: >
@@ -95,7 +95,7 @@ al_folio:
 
 navbar_fixed: true
 footer_fixed: true
-search_enabled: true
+search_enabled: false
 socials_in_search: false
 posts_in_search: true
 bib_search: true
