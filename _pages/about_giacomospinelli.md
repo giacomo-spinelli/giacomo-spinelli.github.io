@@ -7,8 +7,8 @@ I also like dogs, indie music, manga, videogames, and pizza (best with supplì a
 E-mail: {% al_email_protect_link site.data.socials.email %}
 
 <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" target="_blank" rel="noopener" aria-label="Google Scholar profile">
-  <i class="ai ai-google-scholar" aria-hidden="true"></i>
+  <i class="ai ai-google-scholar ai-2x" aria-hidden="true"></i>
 </a>
 <a href="{{ site.data.socials.researchgate_url }}" target="_blank" rel="noopener" aria-label="ResearchGate profile">
-  <i class="ai ai-researchgate" aria-hidden="true"></i>
+  <i class="ai ai-researchgate ai-2x" aria-hidden="true"></i>
 </a>
