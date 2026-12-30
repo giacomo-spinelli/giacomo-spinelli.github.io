@@ -9,10 +9,13 @@ related_publications: false
 
 Can findings of more efficient attentional control in bilinguals be replicated, how well, and can we do better? The OPEN Bilingual Advantage Replicability project (OPEN BAR) aims to answer these questions. 
 
-OPEN BAR is funded by a Fondo Italiano per la Scienza (FIS) 3 Starting Grant to Giacomo Spinelli. Originally proposed with Sapienza University of Rome as a Host Institution, it has later been hosted by the University of Rome Tor Vergata. The abstract of the original proposal can be found below. A copy of the complete proposal (excluding the more technical parts) can be found <a href="{{ '/assets/pdf/openbar-proposal.pdf' | relative_url }}" target="_blank" rel="noopener">here</a>.
+OPEN BAR is funded by a Fondo Italiano per la Scienza (FIS) 3 Starting Grant to Giacomo Spinelli. Originally proposed with Sapienza University of Rome as a Host Institution, it has later been hosted by the University of Rome Tor Vergata. 
 
 Scientific questions about the project should be addressed to {% al_email_protect_link site.data.socials.email %}. 
-Administrative questions should be addressed to {% al_email_protect_link site.data.socials.openbar_admin_email %}.
+
+Administrative questions about the project should be addressed to {% al_email_protect_link site.data.socials.openbar_admin_email %}.
+
+The abstract of the original proposal can be found below. A copy of the complete proposal (excluding the more technical parts) can be found <a href="{{ '/assets/pdf/openbar-proposal.pdf' | relative_url }}" target="_blank" rel="noopener">here</a>.
 
 ## Abstract
 
