@@ -30,7 +30,8 @@ By helping clarify the existence and nature of potential BAs, OPEN BAR will have
 
 ## Main external collaborators
 <a href='https://scholar.google.com/citations?user=RJA32LMAAAAJ'>Simone Sulpizio</a>
+
 <a href='https://scholar.google.com/citations?user=MA4P0FUAAAAJ'>Bruce Morton<a>
 
-{% cite spinelliBilingualismModificationAdaptation2025 %}
-{% cite spinelliBilingualismExecutiveAttention2022 %}
+{% nocite spinelliBilingualismModificationAdaptation2025 %}
+{% nocite spinelliBilingualismExecutiveAttention2022 %}

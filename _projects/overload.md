@@ -15,9 +15,11 @@ Questions about the project can be addressed to {% al_email_protect_link site.da
 
 ## Main external collaborators
 <a href='https://scholar.google.com/citations?user=zNx_jTEAAAAJ'>Klaus Oberauer</a>
+
 <a href='https://scholar.google.com/citations?user=RJA32LMAAAAJ'>Simone Sulpizio</a>
+
 <a href='https://scholar.google.com/citations?user=1RX5WI0AAAAJ'>Steve Lupker</a>
 
-{% cite spinelliNoEvidenceThat2025 %}
-{% cite sulpizioSemanticStroopInterference2024 %}
-{% cite spinelliWorkingMemoryLoad2020 %}
+{% nocite spinelliNoEvidenceThat2025 %}
+{% nocite sulpizioSemanticStroopInterference2024 %}
+{% nocite spinelliWorkingMemoryLoad2020 %}
