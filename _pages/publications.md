@@ -4,7 +4,7 @@ permalink: /publications/
 title: publications
 description: A growing collection of the lab's publications
 nav: true
-nav_order: 5
+nav_order: 6
 ---
 
 <!-- _pages/publications.md -->
