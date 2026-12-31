@@ -520,7 +520,7 @@ You can add news in the about page by adding new Markdown files in the [\_news](
 
 ## Adding Collections
 
-al-folio uses Jekyll [collections](https://jekyllrb.com/docs/collections/) to let you break up your work into categories. The starter comes with four default collections, all declared under `collections:` in [\_config.yml](../_config.yml): `news`, `projects`, `books`, and `teachings`. Items from the `news` collection are automatically displayed on the home page, items from the `projects` collection are displayed on a responsive grid on the projects page, items from the `books` collection are displayed on its own `bookshelf` page inside `submenus`, and items from the `teachings` collection are displayed as course pages (see [Creating a teachings collection](#creating-a-teachings-collection) below).
+al-folio uses Jekyll [collections](https://jekyllrb.com/docs/collections/) to let you break up your work into categories. The starter comes with five default collections, all declared under `collections:` in [\_config.yml](../_config.yml): `news`, `projects`, `resources`, `books`, and `teachings`. Items from the `news` collection are automatically displayed on the home page, items from the `projects` and `resources` collections are displayed on responsive grids on their respective pages, items from the `books` collection are displayed on its own `bookshelf` page inside `submenus`, and items from the `teachings` collection are displayed as course pages (see [Creating a teachings collection](#creating-a-teachings-collection) below).
 
 You can easily create your own collections for any type of content—teaching materials, courses, apps, short stories, or whatever suits your needs.
 
