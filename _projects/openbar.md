@@ -4,14 +4,14 @@ title: OPEN BAR
 description: The OPEN Bilingual Advantage Replicability project
 importance: 1
 category: work
-related_publications: false
+related_publications: true
 ---
 
 Can findings of more efficient attentional control in bilinguals be replicated, how well, and can we do better? The OPEN Bilingual Advantage Replicability project (OPEN BAR) aims to answer these questions. 
 
-OPEN BAR is funded by a Fondo Italiano per la Scienza (FIS) 3 Starting Grant to Giacomo Spinelli. Originally proposed with Sapienza University of Rome as a Host Institution, it has later been hosted by the University of Rome Tor Vergata. 
+OPEN BAR is currently funded by a Fondo Italiano per la Scienza (FIS) 3 Starting Grant to Giacomo Spinelli. Originally proposed with Sapienza University of Rome as a Host Institution, it has later been hosted by the University of Rome Tor Vergata. 
 
-Scientific questions about the project should be addressed to {% al_email_protect_link site.data.socials.email %}. 
+Scientific questions about the project can be addressed to {% al_email_protect_link site.data.socials.email %}. 
 
 Administrative questions about the project should be addressed to {% al_email_protect_link site.data.socials.openbar_admin_email %}.
 
@@ -27,3 +27,10 @@ Specifically, OPEN BAR will:
 3. **enhance their replicability** by developing a new type of study with a theoretically grounded design and an unprecedented wealth of observations which will address all of the obstacles to observing correlations between bilingualism and behavioral/neural measures in BA studies. 
 
 By helping clarify the existence and nature of potential BAs, OPEN BAR will have a tangible impact on the approach to bilingualism in policy making. With a better sense of the replicability of BA studies, a hub to exchange information and resources rapidly, and new terrain for transparent, collaborative initiatives to take place, **BA research itself will be also deeply affected, as will be the image of it in the public eye**. Finally, by adopting and extending cutting-edge open science practices, OPEN BAR will make a **lasting contribution to the scientific community at large**. 
+
+## Main external collaborators
+<a href='https://scholar.google.com/citations?user=RJA32LMAAAAJ'>Simone Sulpizio</a>
+<a href='https://scholar.google.com/citations?user=MA4P0FUAAAAJ'>Bruce Morton<a>
+
+{% cite spinelliBilingualismModificationAdaptation2025 %}
+{% cite spinelliBilingualismExecutiveAttention2022 %}
