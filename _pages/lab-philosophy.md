@@ -3,7 +3,7 @@ layout: page
 title: lab philosophy
 permalink: /lab-philosophy/
 nav: true
-nav_order: 9
+nav_order: 6
 ---
 
 I feel that, as a prospective or new member of a research lab, I’d like to know what I’m getting into. Below are some guiding principles that should give you an idea. 

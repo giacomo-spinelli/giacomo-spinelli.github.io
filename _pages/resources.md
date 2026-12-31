@@ -4,7 +4,7 @@ title: resources
 permalink: /resources/
 description: A collection of resources related to the lab.
 nav: true
-nav_order: 10
+nav_order: 4
 ---
 
 <div class="projects">
