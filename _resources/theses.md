@@ -30,7 +30,7 @@ Theses in our lab will usually fall in one of the following categories:
 
  Before committing to any particular topic or thesis type, it's best to get an idea of what has already been done in the *scientific literature*. Articles published in [peer-reviewed](https://authors.wiley.com/Reviewers/journal-reviewers/what-is-peer-review/index.html) journals are typically considered the most trustworthy scientific reports. However, with some caution, you may also consider other types of reports, such as [preprints](https://forrt.org/glossary/english/preprint/), works presented at scientific meetings, and other theses. So, you'll need to search the literature, get access to the full text of the most relevant studies, and, ideally, keeping those references organize. Below is some useful info to do that.
 
-# Literature search
+### Literature search
 
 To search the scientific literature, it's best to use dedicated search tools.  Here are some of the main ones:
 
@@ -54,7 +54,7 @@ To search the scientific literature, it's best to use dedicated search tools.  H
 
 Note that some modern search engines (e.g., Elicit) only have limited free access. In any case, **avoid using generic search tools** (e.g., Google, ChatGPT, etc.), which may return results from sources not to be trusted or even make things up.
 
-# Getting full-text access
+### Getting full-text access
 
 Search results will typically include a short summary for every report, either the abstract written by the authors or an AI-generated summary.
 
@@ -68,7 +68,7 @@ Note that paywalled articles published from about 2015 onwards often have a prep
 
 In any case, once you obtained access to an article, it's best to download a PDF version of it and save it locally.
 
-# Keeping reports organized
+### Keeping reports organized
 
 Keeping the most relevant reports organized can help a lot when drafting and writing your thesis. For example, you could keep the PDFs you downloaded in a dedicated folder (with different subfolders for papers differing in topics/methods) on your computer. 
 
@@ -78,7 +78,7 @@ The reason is that citations and references should follow the current [APA style
 
 ## Thesis topics currently available
 
-# Bachelor
+### Bachelor
 
 **Attending selectively while switching between unbalanced tasks**
 
@@ -90,7 +90,7 @@ Data collection: No
 
 Data analysis: No
 
-# Master's
+### Master's
 
 **Examining motivational tradeoffs in the capacity of selective attention**
 
